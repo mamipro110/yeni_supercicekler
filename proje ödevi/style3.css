@@ -1,0 +1,330 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    width: 100%;
+    background-color: #ffffff;
+    border-bottom: 2px solid #ddd;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    height: 75px;
+    border-radius: 10px;
+}
+
+.site-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: #2f855a;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+nav ul li a {
+    display: inline-block;
+    text-decoration: none;
+    color: #2d3748;
+    background-color: #f8f9fa;
+    border: 1px solid #cbd5e0;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: bold;
+    min-width: 90px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #38b2ac;
+    color: #ffffff;
+    border-color: #38b2ac;
+}
+
+.header-banner {
+    width: 100%;
+    background-color: #e2e8f0;
+    padding: 20px 0;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.products-page {
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+    flex: 1;
+}
+
+.title-cart-wrapper {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 50px;
+    min-height: 90px;
+}
+
+.products-page h1 {
+    color: #2d3748;
+    margin: 0;
+}
+
+.sepet-kutusu {
+    position: absolute;
+    right: 0;
+    top: -15px;
+    width: 245px;
+    background-color: #ffffff;
+    border: 2px solid #38b2ac;
+    border-radius: 12px;
+    padding: 12px 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    text-align: left;
+    z-index: 30;
+}
+
+.sepet-kutusu h3 {
+    margin: 0 0 8px 0;
+    font-size: 15px;
+    color: #2d3748;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 6px;
+}
+
+#sepet-listesi {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 8px 0;
+    max-height: 100px;
+    overflow-y: auto;
+    font-size: 13px;
+}
+
+#sepet-listesi li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4px;
+    color: #4a5568;
+}
+
+.sil-btn {
+    background-color: #e53e3e;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 1px 6px;
+    font-size: 11px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+.sepet-toplam {
+    font-size: 14px;
+    margin: 8px 0;
+    color: #319795;
+}
+
+#siparisi-tamamla {
+    width: 100%;
+    padding: 8px;
+    background-color: #38b2ac;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#siparisi-tamamla:hover {
+    background-color: #319795;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    justify-items: center;
+    margin-bottom: 50px;
+}
+
+.product-box {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 25px;
+    width: 220px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+}
+
+.product-box:hover {
+    transform: translateY(-5px);
+}
+
+.hexagon {
+    width: 80px;
+    height: 80px;
+    background-color: #38b2ac;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    margin: 0 auto 15px;
+}
+
+.product-box h3 {
+    color: #2d3748;
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+.popup {
+    visibility: hidden;
+    width: 180px;
+    background-color: #2d3748;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    border-radius: 6px;
+    position: absolute;
+    z-index: 20;
+    bottom: 105%;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0;
+    transition: opacity 0.3s;
+    font-size: 13px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.product-box:hover .popup {
+    visibility: visible;
+    opacity: 1;
+}
+
+.price-info {
+    color: #319795;
+    font-weight: bold;
+    margin: 5px 0;
+    width: 100%;
+    text-align: center;
+}
+
+.price-info p {
+    margin: 0;
+    font-size: 17px;
+}
+
+.stock-info {
+    color: #e53e3e;
+    font-weight: bold;
+    margin: 5px 0;
+    width: 100%;
+    text-align: center;
+    font-size: 15px;
+}
+
+.quantity-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 10px 0;
+    width: 100%;
+}
+
+.quantity-box label {
+    font-size: 14px;
+    color: #4a5568;
+    font-weight: bold;
+}
+
+.quantity-box input {
+    width: 55px;
+    padding: 5px;
+    text-align: center;
+    border: 1px solid #cbd5e0;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.total-price {
+    font-size: 14px;
+    color: #2d3748;
+    font-weight: bold;
+    margin: 5px 0 15px 0;
+    width: 100%;
+    text-align: center;
+}
+
+.add-to-cart {
+    background-color: #38b2ac;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.add-to-cart:hover {
+    background-color: #319795;
+}
+
+.add-to-cart:disabled {
+    background-color: #cbd5e0;
+    color: #718096;
+    cursor: not-allowed;
+}
+
+footer {
+    width: 100%;
+    background-color: #000000;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: auto;
+}
+
+.footer-content p {
+    margin: 5px 0;
+    font-size: 14px;
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kayıt Ol / Giriş - Son Nesil Çiçekler</title>
+<link rel="stylesheet" href="style4.css">
+</head>
+<body>
+
+    <header>
+         <div class="logo">
+            <img src="res.jpg" alt="Logo">
+            <span class="site-title"><h1>Süper Çiçekler</h1></span>
+        </div>
+        <nav class="top-nav">
+            <ul>
+                <li><a href="index.html">Anasayfa</a></li>
+                <li><a href="cicekler.html">Çiçeklerimiz</a></li>
+                <li><a href="fiyatlistesi.html">Fiyat Listesi</a></li>
+                <li><a href="kayitol.html">Kayıt Ol / Giriş</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="info-bar" id="info-bar">
+        Son Nesil Çiçekler — Üyelik ve Giriş İşlemleri
+    </div>
+
+    <main class="auth-container">
+       
+        <div class="auth-card left-card">
+            <div class="row-field">
+                <label>Ad Soyad</label>
+                <input type="text" id="giris-ad">
+            </div>
+
+            <div class="row-field">
+                <label>şifre girin</label>
+                <input type="password" id="giris-sifre">
+            </div>
+
+            <div class="center-field">
+                <label>Doğrulama kodunu girin: <strong id="kod-goster"></strong></label>
+                <input type="text" id="giris-kod" class="pill">
+            </div>
+
+            <button type="button" class="btn-main" id="giris-btn">giriş yapın</button>
+        </div>
+
+        
+        <div class="auth-card right-card">
+            <div class="row-field">
+                <label>Ad Soyad</label>
+                <input type="text" id="kayit-ad" class="pill">
+            </div>
+
+            <div class="row-field">
+                <label>sifre girin</label>
+                <input type="password" id="kayit-sifre" class="pill">
+            </div>
+
+            <div class="row-field">
+                <label>sifre doğrulama girin</label>
+                <input type="password" id="kayit-sifre2" class="pill">
+            </div>
+
+            <div class="row-field">
+                <label>E-posta girin</label>
+                <input type="email" id="kayit-eposta" class="pill">
+            </div>
+
+            <div class="save-row">
+                <span class="save-text">kaydet</span>
+                <button type="button" class="btn-save" id="kayit-btn">Kaydet</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Son Nesil Çiçekler. Tüm hakları saklıdır.</p>
+            <p>Adres: Çiçek Sokak No: 1, Kadıköy, İstanbul</p>
+        </div>
+    </footer>
+
+    <script src="uyelik.js"></script>
+</body>
+</html>

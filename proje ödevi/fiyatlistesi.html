@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fiyat Listesi - Süper Çiçekler</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="res.jpg" alt="Logo">
+            <span class="site-title">Süper Çiçekler</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Anasayfa</a></li>
+                <li><a href="cicekler.html">Çiçeklerimiz</a></li>
+                <li><a href="fiyatlistesi.html">Fiyat Listesi</a></li>
+                <li><a href="kayitol.html">Kayıt Ol / Giriş</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="header-banner">
+        <h2>Süper Çiçekler dünyasına hoş geldiniz!</h2>
+    </div>
+
+    <div class="products-page">
+        <div class="title-cart-wrapper">
+            <h1>Özel Çiçeklerimiz (Satılık)</h1>
+
+            <div id="sepet-kutusu" class="sepet-kutusu">
+                <h3>🛒 Sepetim (<span id="sepet-adet">0</span>)</h3>
+                <ul id="sepet-listesi">
+                    <li>Sepetiniz şu an boş.</li>
+                </ul>
+                <p class="sepet-toplam">Genel Toplam: <strong><span id="genel-toplam">0</span> TL</strong></p>
+                <button id="siparisi-tamamla" onclick="satinAl()">Çiçekleri Satın Al</button>
+            </div>
+        </div>
+
+        <div class="products-grid">
+
+            <div class="product-box" data-price="150">
+                <div class="hexagon" style="background-image: url('gül.jpg');"></div>
+                <h3>Gül</h3>
+                <p class="popup">Aşkın ve tutkunun simgesi, mis kokulu klasik kırmızı gül.</p>
+                <div class="price-info"><p class="price">Birim: 150 TL</p></div>
+                <div class="quantity-box"><label>Adet:</label><input type="number" class="qty-input" value="1" min="1" max="50"></div>
+                <div class="total-price">Toplam: 150 TL</div>
+                <button class="add-to-cart">Sepete Ekle</button>
+            </div>
+
+            <div class="product-box" data-price="100">
+                <div class="hexagon" style="background-image: url('papatya.jpg');"></div>
+                <h3>Papatya</h3>
+                <p class="popup">Saflığı ve baharın neşesini yansıtan taze kır papatyaları.</p>
+                <div class="price-info"><p class="price">Birim: 100 TL</p></div>
+                <div class="quantity-box"><label>Adet:</label><input type="number" class="qty-input" value="1" min="1" max="50"></div>
+                <div class="total-price">Toplam: 100 TL</div>
+                <button class="add-to-cart">Sepete Ekle</button>
+            </div>
+
+            <div class="product-box" data-price="250">
+                <div class="hexagon" style="background-image: url('orkide.jpg');"></div>
+                <h3>Orkide</h3>
+                <p class="popup">Zarafetin simgesi, uzun ömürlü ve gösterişli salon orkidesi.</p>
+                <div class="price-info"><p class="price">Birim: 250 TL</p></div>
+                <div class="quantity-box"><label>Adet:</label><input type="number" class="qty-input" value="1" min="1" max="50"></div>
+                <div class="total-price">Toplam: 250 TL</div>
+                <button class="add-to-cart">Sepete Ekle</button>
+            </div>
+
+            <div class="product-box" data-price="120">
+                <div class="hexagon" style="background-image: url('lale.jpg');"></div>
+                <h3>Lale</h3>
+                <p class="popup">Baharın gelişini müjdeleyen canlı ve zarif lale buketi.</p>
+                <div class="price-info"><p class="price">Birim: 120 TL</p></div>
+                <div class="quantity-box"><label>Adet:</label><input type="number" class="qty-input" value="1" min="1" max="50"></div>
+                <div class="total-price">Toplam: 120 TL</div>
+                <button class="add-to-cart">Sepete Ekle</button>
+            </div>
+
+            <div class="product-box" data-price="110">
+                <div class="hexagon" style="background-image: url('Ayçiçeği.jpeg');"></div>
+                <h3>Günebakan</h3>
+                <p class="popup">Güneşe dönen yüzüyle enerji ve mutluluk veren canlı çiçek.</p>
+                <div class="price-info"><p class="price">Birim: 110 TL</p></div>
+                <div class="quantity-box"><label>Adet:</label><input type="number" class="qty-input" value="1" min="1" max="50"></div>
+                <div class="total-price">Toplam: 110 TL</div>
+                <button class="add-to-cart">Sepete Ekle</button>
+            </div>
+
+            <div class="product-box">
+                <div class="hexagon" style="background-image: url('Karanfil.jpeg');"></div>
+                <h3>Karanfil</h3>
+                <p class="popup">Tırtıklı taç yaprakları ve uzun ömürlülüğü ile bilinen sevgi çiçeği.</p>
+                <div class="stock-info">Stokta Yok</div>
+                <div class="quantity-box"><label>Adet:</label><input type="number" value="0" disabled></div>
+                <div class="total-price">Toplam: 0 TL</div>
+                <button class="add-to-cart" disabled>Satın Al</button>
+            </div>
+
+            <div class="product-box" data-price="135">
+                <div class="hexagon" style="background-image: url('begonya.jpg');"></div>
+                <h3>Begonya</h3>
+                <p class="popup">Hem iç mekanlarda hem de dış mekanlarda rengarenk çiçekler açan dekoratif bitki.</p>
+                <div class="price-info"><p class="price">Birim: 135 TL</p></div>
+                <div class="quantity-box"><label>Adet:</label><input type="number" class="qty-input" value="1" min="1" max="50"></div>
+                <div class="total-price">Toplam: 135 TL</div>
+                <button class="add-to-cart">Sepete Ekle</button>
+            </div>
+
+            <div class="product-box" data-price="165">
+                <div class="hexagon" style="background-image: url('frezya.jpg');"></div>
+                <h3>Frezya</h3>
+                <p class="popup">Zarif yapısı ve eşsiz narenciye kokusuyla bilinen neşeli bahar çiçeği.</p>
+                <div class="price-info"><p class="price">Birim: 165 TL</p></div>
+                <div class="quantity-box"><label>Adet:</label><input type="number" class="qty-input" value="1" min="1" max="50"></div>
+                <div class="total-price">Toplam: 165 TL</div>
+                <button class="add-to-cart">Sepete Ekle</button>
+            </div>
+
+            <div class="product-box" data-price="450">
+                <div class="hexagon" style="background-image: url('gece\ kraliçesi.jpg');"></div>
+                <h3>Gece Kraliçesi</h3>
+                <p class="popup">Yılda sadece bir gece açan nadir ve egzotik kokulu kaktüs çiçeği.</p>
+                <div class="price-info"><p class="price">Birim: 450 TL</p></div>
+                <div class="quantity-box"><label>Adet:</label><input type="number" class="qty-input" value="1" min="1" max="50"></div>
+                <div class="total-price">Toplam: 450 TL</div>
+                <button class="add-to-cart">Sepete Ekle</button>
+            </div>
+            <div class="product-box">
+                <div class="hexagon" style="background-image: url('hayalet\ orkide.jpg');"></div>
+                <h3>Hayalet Orkide</h3>
+                <p class="popup">Doğada çok nadir bulunan, yapraksız ve gizemli orkide türü.</p>
+                <div class="stock-info">Stokta Yok</div>
+                <div class="quantity-box"><label>Adet:</label><input type="number" value="0" disabled></div>
+                <div class="total-price">Toplam: 0 TL</div>
+                <button class="add-to-cart" disabled>Satın Al</button>
+            </div>
+            <div class="product-box" data-price="280">
+                <div class="hexagon" style="background-image: url('Gökkuşağı\ Gülü.jpeg');"></div>
+                <h3>Gökkuşağı Gülü</h3>
+                <p class="popup">Her taç yaprağında farklı bir rengi barındıran göz alıcı gül çeşidi.</p>
+                <div class="price-info"><p class="price">Birim: 280 TL</p></div>
+                <div class="quantity-box"><label>Adet:</label><input type="number" class="qty-input" value="1" min="1" max="50"></div>
+                <div class="total-price">Toplam: 280 TL</div>
+                <button class="add-to-cart">Sepete Ekle</button>
+            </div>
+            <div class="product-box" data-price="220">
+                <div class="hexagon" style="background-image: url('Ortanca.jpeg');"></div>
+                <h3>Ortanca</h3>
+                <p class="popup">Toplu çiçek öbekleriyle devasa buketler oluşturan bahar çiçeği.</p>
+                <div class="price-info"><p class="price">Birim: 220 TL</p></div>
+                <div class="quantity-box"><label>Adet:</label><input type="number" class="qty-input" value="1" min="1" max="50"></div>
+                <div class="total-price">Toplam: 220 TL</div>
+                <button class="add-to-cart">Sepete Ekle</button>
+            </div>
+                       <div class="product-box" data-price="180">
+                <div class="hexagon" style="background-image: url('Zambak.jpeg');"></div>
+                <h3>Zambak</h3>
+                <p class="popup">Zarafeti ve saflığı simgeleyen, hoş kokulu klasik asil çiçek.</p>
+                <div class="price-info"><p class="price">Birim: 180 TL</p></div>
+                <div class="quantity-box"><label>Adet:</label><input type="number" class="qty-input" value="1" min="1" max="50"></div>
+                <div class="total-price">Toplam: 180 TL</div>
+                <button class="add-to-cart">Sepete Ekle</button>
+            </div>
+
+            <div class="product-box" data-price="290">
+                <div class="hexagon" style="background-image: url('Şakayık.jpeg');"></div>
+                <h3>Şakayık</h3>
+                <p class="popup">Kat kat yaprakları ve pastel tonlarıyla baharın en sevilen çiçeği.</p>
+                <div class="price-info"><p class="price">Birim: 290 TL</p></div>
+                <div class="quantity-box"><label>Adet:</label><input type="number" class="qty-input" value="1" min="1" max="50"></div>
+                <div class="total-price">Toplam: 290 TL</div>
+                <button class="add-to-cart">Sepete Ekle</button>
+            </div>
+
+            <div class="product-box" data-price="115">
+                <div class="hexagon" style="background-image: url('Lavanta.jpeg');"></div>
+                <h3>Lavanta</h3>
+                <p class="popup">Mor salkımları ve rahatlatıcı kokusuyla bilinen Akdeniz bitkisi.</p>
+                <div class="price-info"><p class="price">Birim: 115 TL</p></div>
+                <div class="quantity-box"><label>Adet:</label><input type="number" class="qty-input" value="1" min="1" max="50"></div>
+                <div class="total-price">Toplam: 115 TL</div>
+                <button class="add-to-cart">Sepete Ekle</button>
+            </div>
+
+            <div class="product-box" data-price="260">
+                <div class="hexagon" style="background-image: url('Manolya.jpeg');"></div>
+                <h3>Manolya</h3>
+                <p class="popup">İlkbaharın habercisi, büyük krem ve pembe tonlarındaki mis kokulu çiçek.</p>
+                <div class="price-info"><p class="price">Birim: 260 TL</p></div>
+                <div class="quantity-box"><label>Adet:</label><input type="number" class="qty-input" value="1" min="1" max="50"></div>
+                <div class="total-price">Toplam: 260 TL</div>
+                <button class="add-to-cart">Sepete Ekle</button>
+            </div>
+
+            <div class="product-box">
+                <div class="hexagon" style="background-image: url('Kardelen.jpeg');"></div>
+                <h3>Kardelen</h3>
+                <p class="popup">Karların arasından başını çıkaran, baharın gelişini müjdeleyen saf çiçek.</p>
+                <div class="stock-info">Stokta Yok</div>
+                <div class="quantity-box"><label>Adet:</label><input type="number" value="0" disabled></div>
+                <div class="total-price">Toplam: 0 TL</div>
+                <button class="add-to-cart" disabled>Satın Al</button>
+            </div>
+
+            <div class="product-box" data-price="210">
+                <div class="hexagon" style="background-image: url('Kanayan\ Kalp.jpeg');"></div>
+                <h3>Kanayan Kalp</h3>
+                <p class="popup">Kalp şeklindeki çiçekleriyle bilinen son derece romantik ve estetik bitki.</p>
+                <div class="price-info"><p class="price">Birim: 210 TL</p></div>
+                <div class="quantity-box"><label>Adet:</label><input type="number" class="qty-input" value="1" min="1" max="50"></div>
+                <div class="total-price">Toplam: 210 TL</div>
+                <button class="add-to-cart">Sepete Ekle</button>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Süper Çiçekler. Tüm hakları saklıdır.</p>
+            <p>Adres: Çiçek Sokak No: 1, Kadıköy, İstanbul</p>
+        </div>
+    </footer>
+
+    <script src="veritabanı1.js"></script>
+</body>
+</html>
